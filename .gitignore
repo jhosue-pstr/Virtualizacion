@@ -1,0 +1,4 @@
+comercial-nova-key.pem
+*.pem
+*.key
+node_modules/
